@@ -2,7 +2,7 @@
 // =====================================
 // LEARNIX AUTHENTICATION SYSTEM
 // =====================================
-
+const API_BASE_URL = "https://learnix-api.onrender.com";
 const loginTab = document.getElementById("loginTab");
 const registerTab = document.getElementById("registerTab");
 

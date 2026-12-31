@@ -2,6 +2,8 @@
 from flask import Flask, request, jsonify, session
 from flask_cors import CORS
 from database import get_db_connection
+from dotenv import load_dotenv
+load_dotenv()
 from werkzeug.security import generate_password_hash, check_password_hash
 from datetime import timedelta
 import os
