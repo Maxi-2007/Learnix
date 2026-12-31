@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnix | Learning Community</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Learnix<span>.</span></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#register">Join Community</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">LEARN · CONNECT · GROW</p>
+
+            <h1>Knowledge grows<br>when we <span>share.</span></h1>
+
+            <p class="description">
+                Welcome to Learnix, a community where curious minds
+                connect, share knowledge, explore ideas and grow together.
+            </p>
+
+            <a href="#register" class="hero-btn">Join Learnix</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>A Community Built for <span>Curious Minds</span></h2>
+        <p>
+            Discover new ideas, connect with learners,
+            participate in discussions and learn something new every day.
+        </p>
+
+        <div class="features">
+            <div class="feature-card">
+                <h3>Learn Together</h3>
+                <p>Explore subjects and exchange knowledge with others.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Share Ideas</h3>
+                <p>Start discussions and share your thoughts.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Grow Together</h3>
+                <p>Build connections and improve your skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOGIN AND REGISTRATION -->
+    <section class="register-section" id="register">
+        <div class="register-box">
+
+            <h2>Welcome to Learnix</h2>
+            <p>Your learning journey starts here.</p>
+
+            <!-- Login and Register tabs -->
+            <div class="auth-tabs">
+                <button type="button" id="loginTab" class="auth-tab active">
+                    Login
+                </button>
+
+                <button type="button" id="registerTab" class="auth-tab">
+                    Register
+                </button>
+            </div>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm">
+
+                <input
+                    type="email"
+                    id="login_email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="login_password"
+                    placeholder="Password"
+                    required
+                >
+
+                <button type="submit" id="loginButton">
+                    Login
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+            <!-- REGISTRATION FORM -->
+            <form id="registerForm" hidden>
+
+                <input
+                    type="text"
+                    id="full_name"
+                    placeholder="Full Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="register_email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="register_password"
+                    placeholder="Password (minimum 8 characters)"
+                    minlength="8"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="confirm_password"
+                    placeholder="Confirm Password"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit" id="registerButton">
+                    Create Account
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        <h3>Learnix.</h3>
+        <p>Learn. Connect. Grow.</p>
+        <p>&copy; 2026 Learnix. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
